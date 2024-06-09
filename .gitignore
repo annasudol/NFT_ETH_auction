@@ -1,0 +1,14 @@
+node_modules
+coverage
+coverage.json
+typechain
+typechain-types
+.vercel
+
+# OpenZeppelin
+.openzeppelin
+
+# Hardhat files
+cache
+artifacts
+config.bat
